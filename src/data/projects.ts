@@ -116,36 +116,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "mau-pricing",
-    title: "MAU Pricing Model",
-    company: "OneSignal",
-    type: "case-study",
-    tagline: "Redesigning pricing in 10 weeks to protect the business from an existential platform change.",
-    tags: ["Pricing", "Business Strategy", "Speed to Market"],
-    timeline: "April – July 2024 (10 weeks)",
-    role: "Product Manager",
-    summary:
-      "When Google announced it would remove inactive devices from subscriber bases, OneSignal faced a major financial risk. I led the design and launch of a new MAU-based pricing model in 10 weeks — a full pricing architecture change under real time pressure.",
-    problem:
-      "Google's removal of inactive devices threatened to significantly reduce subscriber counts for OneSignal customers — and with it, OneSignal's revenue tied to subscriber-based pricing. We needed a new model that was fair to customers and protected the business.",
-    approach:
-      "Moved fast. Aligned stakeholders across product, engineering, finance, and go-to-market in parallel. Made deliberate decisions about what to simplify and what to preserve. Treated it as a product launch with a hard deadline.",
-    built: [
-      "New Monthly Active Users (MAU) pricing architecture",
-      "Pricing logic and entitlement system updates",
-      "Customer-facing billing FAQ and documentation",
-      "Internal rollout and migration plan",
-    ],
-    outcome:
-      "All new customers moved to MAU plans on July 1; approximately 40% of enterprise customers migrated at launch. The new model successfully offset the projected revenue impact from FCM changes. Customer and sales reception was positive — cleaner model, easier to compare against competitors.",
-    links: [
-      {
-        label: "Billing FAQ",
-        url: "https://documentation.onesignal.com/docs/en/billing-faq#monthly-active-users-mau",
-      },
-    ],
-  },
-  {
     slug: "users-to-contexts",
     title: "Users to Contexts",
     company: "LaunchDarkly",
