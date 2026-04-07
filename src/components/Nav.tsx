@@ -19,7 +19,7 @@ export default function Nav() {
     >
       <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
         <a
-          href="#hero"
+          href="/"
           className="font-serif text-lg font-semibold text-white hover:text-[#a3a3a3] transition-colors"
         >
           Amanda Moreland
@@ -31,16 +31,14 @@ export default function Nav() {
           <a href="/work" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
             Work
           </a>
+          <a href="/resume" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
+            Resume
+          </a>
+          <a href="/projects" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
+            Personal Projects
+          </a>
           <a href="/#contact" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
             Contact
-          </a>
-          <a
-            href="https://drive.google.com/file/d/104pjTVX8Lvq2Z2IsPpB5SXyT31z_PpY4/view?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm px-4 py-2 bg-white text-black rounded-full hover:bg-[#e5e5e5] transition-colors"
-          >
-            Resume
           </a>
         </div>
       </div>

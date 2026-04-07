@@ -12,6 +12,7 @@ export type Project = {
   approach: string;
   built: string[];
   outcome: string;
+  url?: string;
   links?: { label: string; url: string }[];
 };
 
@@ -172,44 +173,62 @@ export const projects: Project[] = [
     links: [],
   },
   {
-    slug: "on-tapestry",
-    title: "On Tapestry",
+    slug: "fat-wave",
+    title: "Fat Wave",
     company: undefined,
     type: "personal",
     tagline: "A website builder built around how small businesses actually run.",
     tags: ["AI", "Small Business", "Payments", "In Progress"],
     timeline: "2025 – Present",
     role: "Co-founder & Product",
+    url: "https://fatwave.ai",
     summary:
-      "On Tapestry is a website builder for small business owners — built around the things they actually need to run the public-facing side of their business. From recurring payments to communicating with patrons, it's designed for the owner, not the developer.",
+      "Fat Wave is a website builder for small business owners — built around the things they actually need to run the public-facing side of their business. From recurring payments to communicating with patrons, it's designed for the owner, not the developer.",
     problem:
       "Most website builders are built for designers and developers, or they're so generic that small business owners spend hours fighting the tool instead of running their business. The real need is something that starts from how a small business operates — recurring payments, patron communication, information — and builds the website around that.",
     approach:
       "Building with my partner, using AI to accelerate development and design. Focused on the small business owner as the primary user — someone who knows their business deeply but shouldn't need to know anything about websites.",
-    built: [
-      "[TO FILL IN as the project develops]",
-    ],
+    built: ["In progress."],
     outcome: "In progress.",
     links: [],
   },
   {
-    slug: "kitchen-table",
-    title: "Kitchen Table",
+    slug: "next-size",
+    title: "Next Size",
     company: undefined,
     type: "personal",
-    tagline: "Meal planning that works with your life — your kitchen, your constraints, your favorite chefs.",
+    tagline: "Clothing size tracking for kids, so you always know what they need next.",
+    tags: ["AI", "Consumer", "Parenting", "In Progress"],
+    timeline: "2025 – Present",
+    role: "Founder & Product",
+    url: "https://nextsize.clothing",
+    summary:
+      "Next Size helps parents track what clothing their kids have, what fits, and what they'll need next. Built to eliminate the chaos of kid clothing — the random sizes, the seasonal gaps, the hand-me-down piles.",
+    problem:
+      "Parents constantly overbuy, underbuy, or forget what their kids actually need. There's no good way to track what fits, what's coming, and what gaps need filling.",
+    approach:
+      "Building with AI to make the tracking fast and the recommendations smart. Focused on the parent who just wants to know: what does my kid actually need right now?",
+    built: ["In progress."],
+    outcome: "In progress.",
+    links: [],
+  },
+  {
+    slug: "kitchen-land",
+    title: "Kitchen Land",
+    company: undefined,
+    type: "personal",
+    tagline: "Meal planning built around your actual kitchen, your constraints, and your favorite chefs.",
     tags: ["AI", "Consumer", "Meal Planning", "In Progress"],
     timeline: "2025 – Present",
     role: "Founder & Product",
+    url: "https://kitchen.land",
     summary:
-      "Kitchen Table is a meal planning app built around your actual kitchen. It tracks your inventory, makes it easy to log incoming groceries, and plans meals around real constraints — use the most perishable items from your CSA first, make something easy on Monday, draw inspiration from your favorite cookbooks and chefs.",
+      "Kitchen Land is a meal planning app built around your actual kitchen. It tracks your inventory, makes it easy to log incoming groceries, and plans meals around real constraints — use the most perishable items from your CSA first, make something easy on Monday, draw inspiration from your favorite cookbooks and chefs.",
     problem:
       "Meal planning apps are either too rigid (preset plans that ignore what you have) or too open-ended (blank-slate recipe browsers). The real need is something that starts from your kitchen and your life, and meets you there.",
     approach:
       "Building with Claude as a collaborator. Starting with the inventory and constraint logic as the core, and building the inspiration layer (chefs, cookbooks) on top of a foundation that actually knows what you have.",
-    built: [
-      "[TO FILL IN as the project develops]",
-    ],
+    built: ["In progress."],
     outcome: "In progress.",
     links: [],
   },
