@@ -21,12 +21,12 @@ export const projects: Project[] = [
     title: "User Model",
     company: "OneSignal",
     type: "case-study",
-    tagline: "Rebuilding the foundational data model for a platform used by millions of developers.",
+    tagline: "End-to-end redesign of OneSignal's core data model from devices to users, enabling Custom Events, Event Streams, and enterprise deals the old architecture couldn't support.",
     tags: ["Data Infrastructure", "Developer Tools", "Alpha → GA"],
     timeline: "May 2022 – August 2023",
     role: "Product Manager",
     summary:
-      "OneSignal's original data model was device-centric — built for a world where a user and a device were the same thing. As apps grew more complex, that assumption broke down. I led the redesign and launch of a new User Model that gave developers a proper identity layer, shipped from Alpha through GA.",
+      "Led the end-to-end redesign of OneSignal's core data model from devices to users, coordinating across 6 product pods and shipping new APIs, SDKs, and UX across every platform. The new model directly enabled Custom Events, Event Streams, and new integrations, and opened the door to enterprise deals the old architecture couldn't support.",
     problem:
       "OneSignal's device-centric data model didn't reflect how modern apps think about users. A single person might have multiple devices, multiple platforms, and multiple identities across an app. Developers were working around limitations constantly, and it created real product and compliance risk for OneSignal long-term.",
     approach:
@@ -52,12 +52,12 @@ export const projects: Project[] = [
     title: "Event Streams & Webhooks",
     company: "OneSignal",
     type: "case-study",
-    tagline: "Building a real-time event delivery system from the ground up — at billions of events per second.",
+    tagline: "A native webhook platform delivering millions of events per second. $1M in revenue in year one, and a consistent factor in closing enterprise deals.",
     tags: ["Infrastructure", "Data Products", "Integrations"],
     timeline: "June 2023 – September 2024",
     role: "Product Manager",
     summary:
-      "What started as journey webhooks evolved into a full event streaming platform. I led the product arc from Journey Webhooks through Message Events, the underlying delivery infrastructure, and Event Streams GA — giving customers real-time access to their data at scale.",
+      "Led the build of a webhook platform delivering millions of events per second, giving customers a direct path to their engagement data without routing through expensive CDP integrations. Event Streams drove $1M in revenue in its first year and became a consistent factor in closing enterprise deals.",
     problem:
       "Customers had no reliable way to get real-time event data out of OneSignal and into their own systems. Existing export mechanisms were batch-based and slow. As OneSignal's scale grew, the gap between what customers needed and what was available widened significantly.",
     approach:
@@ -87,12 +87,12 @@ export const projects: Project[] = [
     title: "Custom Events",
     company: "OneSignal",
     type: "case-study",
-    tagline: "Giving customers the ability to bring their own events — and act on them.",
+    tagline: "Led Custom Events from inception through GA — 97 customer organizations ingesting 377M events weekly within months of launch.",
     tags: ["Data Ingestion", "CDPs", "Developer Tools", "Alpha → GA"],
     timeline: "December 2024 – September 2025",
     role: "Product Manager",
     summary:
-      "Custom Events let OneSignal customers ingest their own event data — via API, CDPs, and data warehouses — and use it to power messaging and segmentation. I led the product from Alpha through GA, including a pricing model update and an AI-led documentation process.",
+      "Led Custom Events from inception through GA, shipping support for complex JSON event objects ingested from 25+ sources and used for event-driven segmentation and journey triggers. Within months of launch, 97 customer organizations were ingesting 377M events weekly, putting OneSignal in direct competition with larger enterprise engagement platforms.",
     problem:
       "Customers were losing context converting rich event data from tools like Amplitude, Mixpanel, and Segment into flat key-value Data Tags. OneSignal's existing tagging model couldn't represent the structure, timing, or relationships in that data — and customers knew it.",
     approach:
@@ -120,12 +120,12 @@ export const projects: Project[] = [
     title: "Users to Contexts",
     company: "LaunchDarkly",
     type: "case-study",
-    tagline: "Evolving a platform's core targeting model to support the way modern teams actually build.",
+    tagline: "Owned the targeting layer of LaunchDarkly's migration from Users to Contexts, removing a conceptual barrier that had been limiting the platform's credibility with sophisticated engineering customers.",
     tags: ["Platform", "Developer Experience", "Data Model"],
     timeline: "September 2021 – January 2023",
     role: "Product Manager",
     summary:
-      "LaunchDarkly's user-based targeting model was showing its age. As customers built more complex applications — with organizations, devices, services, and more as first-class targeting entities — the model couldn't keep up. Users to Contexts was a platform-level evolution to fix that.",
+      "Owned the targeting and visibility layer of LaunchDarkly's migration from 'Users' to 'Contexts,' a foundational change touching every part of the product across nearly every team. The new model removed a conceptual barrier that had been limiting the platform's credibility with sophisticated engineering customers.",
     problem:
       "LaunchDarkly's targeting was built around a single \"user\" entity. But modern apps need to target feature flags at many kinds of things — companies, devices, API consumers, anonymous sessions. The user model was a ceiling customers kept hitting.",
     approach:
@@ -144,12 +144,12 @@ export const projects: Project[] = [
     title: "Messaging & Communications Platform",
     company: "Hearsay Systems",
     type: "case-study",
-    tagline: "Taking a product from its earliest days to maturity in a highly regulated industry.",
+    tagline: "Built Hearsay Relate into a mature enterprise product over two years. Revenue doubled, NPS up 15 points.",
     tags: ["Enterprise", "Compliance", "Customer Communications", "Long-term Ownership"],
     timeline: "April 2019 – April 2021",
     role: "Senior Product Manager",
     summary:
-      "I owned the messaging and communications product at Hearsay — the fastest-growing product at the company — across two years of major investment. That meant navigating TCPA and FINRA compliance, building deep customer relationships, reshaping team process, and shifting the culture from reactive to visionary.",
+      "Built Hearsay Relate into a mature enterprise product over two years, shipping across the full communication lifecycle for financial advisors and insurance agents operating under strict compliance requirements. Revenue doubled, NPS improved by 15 points, and the customer advisory board I built became a model for how the broader team approached customer engagement.",
     problem:
       "The product had strong early traction but needed real investment to grow up. There was a culture of saying yes to every customer request, no long-term vision, and a collaboration process between engineering, design, and product that slowed everything down.",
     approach:
