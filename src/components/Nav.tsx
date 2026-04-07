@@ -28,9 +28,6 @@ export default function Nav() {
           <a href="/#about" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
             About
           </a>
-          <a href="/work" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
-            Work
-          </a>
           <a href="/resume" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
             Resume
           </a>
