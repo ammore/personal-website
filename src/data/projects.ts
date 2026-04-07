@@ -23,7 +23,7 @@ export const projects: Project[] = [
     type: "case-study",
     tagline: "Rebuilding the foundational data model for a platform used by millions of developers.",
     tags: ["Data Infrastructure", "Developer Tools", "Alpha → GA"],
-    timeline: "2022 – August 2023",
+    timeline: "May 2022 – August 2023",
     role: "Product Manager",
     summary:
       "OneSignal's original data model was device-centric — built for a world where a user and a device were the same thing. As apps grew more complex, that assumption broke down. I led the redesign and launch of a new User Model that gave developers a proper identity layer, shipped from Alpha through GA.",
@@ -39,7 +39,7 @@ export const projects: Project[] = [
       "Alpha (Jan 2023), Beta 1 (Feb), Beta 2 (May), GA (Aug 2023)",
     ],
     outcome:
-      "[TO FILL IN — what changed for developers? Adoption metrics? Customer feedback?]",
+      "The new model shipped end-to-end — touching all APIs, SDKs, and UX across the platform — coordinating 20+ engineers across 8 product pods with a backwards-compatible migration path for a platform used by 1 in 5 apps in the App Store. Custom Events was directly unlocked as a downstream result, and the new identity layer expanded enterprise sales opportunities that weren't possible before.",
     links: [
       {
         label: "Migration Guide",
@@ -52,9 +52,9 @@ export const projects: Project[] = [
     title: "Event Streams & Webhooks",
     company: "OneSignal",
     type: "case-study",
-    tagline: "Building a real-time event delivery system from the ground up — at billions of events per minute.",
+    tagline: "Building a real-time event delivery system from the ground up — at billions of events per second.",
     tags: ["Infrastructure", "Data Products", "Integrations"],
-    timeline: "April 2023 – September 2024",
+    timeline: "June 2023 – September 2024",
     role: "Product Manager",
     summary:
       "What started as journey webhooks evolved into a full event streaming platform. I led the product arc from Journey Webhooks through Message Events, the underlying delivery infrastructure, and Event Streams GA — giving customers real-time access to their data at scale.",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
       "CDP Event Export integrations — Mixpanel, Amplitude, Segment (Dec 2023)",
     ],
     outcome:
-      "[TO FILL IN — customer impact, adoption, reliability metrics, feedback]",
+      "The webhook platform drove $1M in revenue in the first year, with continued growth and strong adoption among enterprise and developer customers. Event Streams became a key factor in closing enterprise deals — giving customers a new level of insight and control over their data that wasn't possible before.",
     links: [
       {
         label: "Journeys Webhook Docs",
@@ -89,12 +89,12 @@ export const projects: Project[] = [
     type: "case-study",
     tagline: "Giving customers the ability to bring their own events — and act on them.",
     tags: ["Data Ingestion", "CDPs", "Developer Tools", "Alpha → GA"],
-    timeline: "April 2025 – September 2025",
+    timeline: "December 2024 – September 2025",
     role: "Product Manager",
     summary:
       "Custom Events let OneSignal customers ingest their own event data — via API, CDPs, and data warehouses — and use it to power messaging and segmentation. I led the product from Alpha through GA, including a pricing model update and an AI-led documentation process.",
     problem:
-      "[TO FILL IN — what was the customer pain? What couldn't they do before?]",
+      "Customers were losing context converting rich event data from tools like Amplitude, Mixpanel, and Segment into flat key-value Data Tags. OneSignal's existing tagging model couldn't represent the structure, timing, or relationships in that data — and customers knew it.",
     approach:
       "Launched in three phases: Alpha (API ingestion), Beta (CDP integrations), GA (data warehouse support via Census and others). Used an AI-led process to build out the Events Index documentation at scale.",
     built: [
@@ -107,7 +107,7 @@ export const projects: Project[] = [
       "Pricing model updates to support Custom Events",
     ],
     outcome:
-      "[TO FILL IN — adoption, customer feedback, business impact]",
+      "97 customer orgs were using the product within weeks of GA, with approximately 377 million custom events ingested weekly and growing. Bitcoin.com reported improved user engagement. Sales teams cited Custom Events as bringing OneSignal toe-to-toe with larger enterprise engagement platforms.",
     links: [
       {
         label: "Custom Events Docs",
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     type: "case-study",
     tagline: "Redesigning pricing in 10 weeks to protect the business from an existential platform change.",
     tags: ["Pricing", "Business Strategy", "Speed to Market"],
-    timeline: "May 2024 (10 weeks)",
+    timeline: "April – July 2024 (10 weeks)",
     role: "Product Manager",
     summary:
       "When Google announced it would remove inactive devices from subscriber bases, OneSignal faced a major financial risk. I led the design and launch of a new MAU-based pricing model in 10 weeks — a full pricing architecture change under real time pressure.",
@@ -137,7 +137,7 @@ export const projects: Project[] = [
       "Internal rollout and migration plan",
     ],
     outcome:
-      "[TO FILL IN — financial impact, customer response, adoption of new model]",
+      "All new customers moved to MAU plans on July 1; approximately 40% of enterprise customers migrated at launch. The new model successfully offset the projected revenue impact from FCM changes. Customer and sales reception was positive — cleaner model, easier to compare against competitors.",
     links: [
       {
         label: "Billing FAQ",
@@ -152,21 +152,21 @@ export const projects: Project[] = [
     type: "case-study",
     tagline: "Evolving a platform's core targeting model to support the way modern teams actually build.",
     tags: ["Platform", "Developer Experience", "Data Model"],
-    timeline: "2022",
+    timeline: "September 2021 – January 2023",
     role: "Product Manager",
     summary:
       "LaunchDarkly's user-based targeting model was showing its age. As customers built more complex applications — with organizations, devices, services, and more as first-class targeting entities — the model couldn't keep up. Users to Contexts was a platform-level evolution to fix that.",
     problem:
       "LaunchDarkly's targeting was built around a single \"user\" entity. But modern apps need to target feature flags at many kinds of things — companies, devices, API consumers, anonymous sessions. The user model was a ceiling customers kept hitting.",
     approach:
-      "[TO FILL IN — how did you approach the migration? Customer research? Engineering collaboration? Rollout strategy?]",
+      "I was one of the lead PMs on the initiative, owning flag visibility — how flags are targeted and the user-facing (now context-facing) parts of the product. Nearly every team at LaunchDarkly contributed. I worked closely with engineering and design to define the migration path and ensure the new model was both flexible enough for power users and approachable for teams new to multi-context targeting.",
     built: [
       "New multi-context targeting model replacing the legacy user model",
       "Migration path for existing customers",
       "Documentation and developer guidance",
     ],
     outcome:
-      "[TO FILL IN — customer feedback, adoption, impact on the platform]",
+      "The initiative meaningfully improved platform clarity for power users and opened up new targeting use cases that weren't possible under the old model. The full scope shipped after my tenure ended in January 2023.",
     links: [],
   },
   {
@@ -176,7 +176,7 @@ export const projects: Project[] = [
     type: "case-study",
     tagline: "Taking a product from its earliest days to maturity in a highly regulated industry.",
     tags: ["Enterprise", "Compliance", "Customer Communications", "Long-term Ownership"],
-    timeline: "2019 – 2021",
+    timeline: "April 2019 – April 2021",
     role: "Senior Product Manager",
     summary:
       "I owned the messaging and communications product at Hearsay — the fastest-growing product at the company — across two years of major investment. That meant navigating TCPA and FINRA compliance, building deep customer relationships, reshaping team process, and shifting the culture from reactive to visionary.",
@@ -198,7 +198,7 @@ export const projects: Project[] = [
       "Customer Advisory Council",
     ],
     outcome:
-      "Took the fastest-growing product at the company from its infancy to maturity. Shifted team culture away from reactive \"yes\" culture toward a long-term vision with genuine buy-in. Built lasting customer relationships that informed the roadmap for years.",
+      "Doubled revenue for the Relate product over two years. Signed and grew 5 major enterprise customers; NPS improved approximately 15 points. Shifted the team culture away from reactive \"yes\" toward a long-term vision with real buy-in, and built lasting customer relationships that informed the roadmap for years.",
     links: [],
   },
   {

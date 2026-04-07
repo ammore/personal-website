@@ -8,33 +8,31 @@ export default function Hero() {
     >
       <div className="max-w-5xl mx-auto w-full py-24 grid md:grid-cols-2 gap-16 items-center">
         <div>
-          <p className="text-[#b5714f] text-sm font-medium tracking-widest uppercase mb-6">
+          <p className="text-[#0d9488] text-sm font-medium tracking-widest uppercase mb-6">
             Product Manager
           </p>
-          <h1 className="font-serif text-6xl md:text-7xl font-semibold text-[#2d2926] leading-tight mb-8">
+          <h1 className="font-serif text-6xl md:text-7xl font-semibold text-white leading-tight mb-8">
             Hi, I&apos;m
             <br />
             Amanda.
           </h1>
-          <p className="text-xl text-[#8a7d72] leading-relaxed mb-10">
-            I build products by bringing people together. Collaboration isn&apos;t
-            just a value I hold — it&apos;s how I work, how I build teams, and
-            how I ship things that actually matter.
+          <p className="text-xl text-[#94a3b8] leading-relaxed mb-10">
+            Ten years of figuring out what to build and making sure it actually gets built.
           </p>
-          <div className="flex items-center gap-3 text-[#8a7d72] text-sm mb-12">
+          <div className="flex items-center gap-3 text-[#94a3b8] text-sm mb-12">
             <span>📍</span>
             <span>South Lake Tahoe, CA</span>
           </div>
           <div className="flex flex-wrap gap-4">
             <a
               href="/work"
-              className="px-6 py-3 bg-[#2d2926] text-white rounded-full text-sm hover:bg-[#b5714f] transition-colors"
+              className="px-6 py-3 bg-[#0d9488] text-white rounded-full text-sm hover:bg-[#0f766e] transition-colors"
             >
               View My Work
             </a>
             <a
-              href="#contact"
-              className="px-6 py-3 border border-[#e5ddd5] text-[#2d2926] rounded-full text-sm hover:border-[#b5714f] hover:text-[#b5714f] transition-colors"
+              href="/#contact"
+              className="px-6 py-3 border border-[#334155] text-[#cbd5e1] rounded-full text-sm hover:border-[#0d9488] hover:text-white transition-colors"
             >
               Get in Touch
             </a>
