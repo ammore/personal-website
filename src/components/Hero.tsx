@@ -8,7 +8,7 @@ export default function Hero() {
     >
       <div className="max-w-5xl mx-auto w-full py-24 grid md:grid-cols-2 gap-16 items-center">
         <div>
-          <p className="text-[#0d9488] text-sm font-medium tracking-widest uppercase mb-6">
+          <p className="text-[#ffffff] text-sm font-medium tracking-widest uppercase mb-6">
             Product Manager
           </p>
           <h1 className="font-serif text-6xl md:text-7xl font-semibold text-white leading-tight mb-8">
@@ -16,20 +16,20 @@ export default function Hero() {
             <br />
             Amanda.
           </h1>
-          <div className="flex items-center gap-3 text-[#94a3b8] text-sm mb-12">
+          <div className="flex items-center gap-3 text-[#a3a3a3] text-sm mb-12">
             <span>📍</span>
             <span>South Lake Tahoe, CA</span>
           </div>
           <div className="flex flex-wrap gap-4">
             <a
               href="/work"
-              className="px-6 py-3 bg-[#0d9488] text-white rounded-full text-sm hover:bg-[#0f766e] transition-colors"
+              className="px-6 py-3 bg-white text-black rounded-full text-sm hover:bg-[#e5e5e5] transition-colors"
             >
               View My Work
             </a>
             <a
               href="/#contact"
-              className="px-6 py-3 border border-[#334155] text-[#cbd5e1] rounded-full text-sm hover:border-[#0d9488] hover:text-white transition-colors"
+              className="px-6 py-3 border border-[#262626] text-[#d4d4d4] rounded-full text-sm hover:border-[#ffffff] hover:text-white transition-colors"
             >
               Get in Touch
             </a>
