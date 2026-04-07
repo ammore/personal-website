@@ -37,7 +37,7 @@ export default function Hero() {
         </div>
 
         <div className="flex justify-center md:justify-end">
-          <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl overflow-hidden">
+          <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden">
             <Image
               src="/headshot.jpg"
               alt="Amanda Moreland"
