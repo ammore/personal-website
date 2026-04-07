@@ -16,9 +16,6 @@ export default function Hero() {
             <br />
             Amanda.
           </h1>
-          <p className="text-xl text-[#94a3b8] leading-relaxed mb-10">
-            Ten years of figuring out what to build and making sure it actually gets built.
-          </p>
           <div className="flex items-center gap-3 text-[#94a3b8] text-sm mb-12">
             <span>📍</span>
             <span>South Lake Tahoe, CA</span>
