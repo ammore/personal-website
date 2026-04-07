@@ -2,19 +2,19 @@ import Image from "next/image";
 
 const values = [
   {
-    label: "Collaboration first",
+    label: "Systems thinker",
     description:
-      "I believe the best products come from teams that communicate openly and trust each other. I invest heavily in the relationships across engineering, design, and the business.",
+      "I start at the strategy layer before getting into features, understanding how the customer, the market, the business, and the platform fit together before deciding what to build.",
   },
   {
-    label: "Customer obsessed",
+    label: "Customer depth",
     description:
-      "I've built Customer Advisory Councils, run deep user research programs, and made it a priority to bring the customer's voice into every decision.",
+      "I've built Customer Advisory Councils, run extensive user research, and spent years embedded with enterprise and developer customers. That proximity shapes every prioritization decision.",
   },
   {
-    label: "Long-term thinker",
+    label: "Organizational clarity",
     description:
-      "I push back on short-term \"yes\" culture. I'd rather build a clear vision and get buy-in than ship something that doesn't hold up.",
+      "I help teams move in the same direction by building shared context, making tradeoffs explicit, and keeping everyone focused on outcomes over output.",
   },
 ];
 
