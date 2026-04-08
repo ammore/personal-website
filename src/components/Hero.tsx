@@ -22,10 +22,10 @@ export default function Hero() {
           </div>
           <div className="flex flex-wrap gap-4">
             <a
-              href="/work"
+              href="/resume"
               className="px-6 py-3 bg-white text-black rounded-full text-sm hover:bg-[#e5e5e5] transition-colors"
             >
-              View My Work
+              Resume
             </a>
             <a
               href="/#contact"
