@@ -10,6 +10,25 @@ export default function ResumePage() {
     <>
       <Nav />
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
+        <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
+          <a
+            href="/amanda-moreland-resume.pdf"
+            download
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "6px",
+              fontSize: "0.85rem",
+              color: "#555",
+              border: "1px solid #ddd",
+              borderRadius: "999px",
+              padding: "6px 14px",
+              textDecoration: "none",
+            }}
+          >
+            ↓ Download PDF
+          </a>
+        </div>
         <div style={{
           fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif',
           maxWidth: "800px",
