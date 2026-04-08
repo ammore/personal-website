@@ -16,6 +16,9 @@ export default function Hero() {
             <br />
             Amanda.
           </h1>
+          <p className="text-xl text-[#a3a3a3] leading-relaxed mb-10">
+            10 years turning platform complexity into revenue. I build data infrastructure, integrations, and AI-driven development practices that scale engagement platforms into enterprise businesses.
+          </p>
           <div className="flex items-center gap-3 text-[#a3a3a3] text-sm mb-12">
             <span>📍</span>
             <span>South Lake Tahoe, CA</span>
