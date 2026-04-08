@@ -15,11 +15,7 @@ export default function ProjectsPage() {
         <h1 className="font-serif text-5xl md:text-6xl font-semibold text-white mb-6">
           Things I&apos;m building.
         </h1>
-        <p className="text-[#a3a3a3] text-lg max-w-2xl leading-relaxed mb-20">
-          Side projects I&apos;m working on outside of my day job — all built with AI as a core part of the development process.
-        </p>
-
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
           {personalProjects.map((project) => (
             <div key={project.slug} className="bg-[#111111] rounded-2xl p-7 flex flex-col">
               <div className="mb-4">
