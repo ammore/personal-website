@@ -34,15 +34,6 @@ export default function Contact() {
             <span>◷</span>
             <span>Schedule a call</span>
           </a>
-          <a
-            href="https://drive.google.com/file/d/104pjTVX8Lvq2Z2IsPpB5SXyT31z_PpY4/view?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 px-6 py-4 border border-[#262626] bg-[#111111] text-[#d4d4d4] rounded-2xl text-sm hover:border-[#ffffff] hover:text-white transition-colors"
-          >
-            <span>↓</span>
-            <span>Resume</span>
-          </a>
         </div>
       </div>
     </section>
