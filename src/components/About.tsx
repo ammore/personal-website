@@ -47,17 +47,6 @@ export default function About() {
               />
             </div>
           </div>
-
-          <div className="grid grid-cols-1 gap-4">
-            {values.map((v) => (
-              <div key={v.label} className="bg-[#111111] rounded-2xl p-5">
-                <p className="font-medium text-white mb-1">{v.label}</p>
-                <p className="text-sm text-[#a3a3a3] leading-relaxed">
-                  {v.description}
-                </p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>
