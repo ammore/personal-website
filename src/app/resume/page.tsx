@@ -1,3 +1,5 @@
+"use client";
+
 import Nav from "@/components/Nav";
 
 const css = `
@@ -91,9 +93,8 @@ export default function ResumePage() {
       <Nav />
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
         <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
-          <a
-            href="/amanda-moreland-resume.pdf"
-            download
+          <button
+            onClick={() => window.print()}
             style={{
               display: "inline-flex",
               alignItems: "center",
@@ -103,11 +104,12 @@ export default function ResumePage() {
               border: "1px solid #ddd",
               borderRadius: "999px",
               padding: "6px 14px",
-              textDecoration: "none",
+              background: "none",
+              cursor: "pointer",
             }}
           >
             ↓ Download PDF
-          </a>
+          </button>
         </div>
         <div className="resume-body">
 
