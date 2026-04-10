@@ -5,7 +5,8 @@ export const resumeBodyHtml = `
 <h1>Amanda Moreland</h1>
 <div class="subtitle">Product Leader</div>
 <div class="contact">
-  585-797-7879 &middot; <a href="mailto:amanda.m.moreland@gmail.com">amanda.m.moreland@gmail.com</a> &middot; <a href="https://linkedin.com/in/amoreland">linkedin.com/in/amoreland</a> &middot; <a href="https://amandamore.land">amandamore.land</a> &middot; California
+  585-797-7879 &middot; <a href="mailto:amanda.m.moreland@gmail.com">amanda.m.moreland@gmail.com</a><br>
+  <a href="https://linkedin.com/in/amoreland">linkedin.com/in/amoreland</a> &middot; <a href="https://amandamore.land">amandamore.land</a> &middot; California
 </div>
 
 <h2>Summary</h2>
