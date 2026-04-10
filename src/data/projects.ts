@@ -173,26 +173,6 @@ export const projects: Project[] = [
     links: [],
   },
   {
-    slug: "fat-wave",
-    title: "Fat Wave",
-    company: undefined,
-    type: "personal",
-    tagline: "A website builder built around how small businesses actually run.",
-    tags: ["AI", "Small Business", "Payments", "In Progress"],
-    timeline: "2025 – Present",
-    role: "Co-founder & Product",
-    url: "https://fatwave.ai",
-    summary:
-      "Fat Wave is a website builder for small business owners — built around the things they actually need to run the public-facing side of their business. From recurring payments to communicating with patrons, it's designed for the owner, not the developer.",
-    problem:
-      "Most website builders are built for designers and developers, or they're so generic that small business owners spend hours fighting the tool instead of running their business. The real need is something that starts from how a small business operates — recurring payments, patron communication, information — and builds the website around that.",
-    approach:
-      "Building with my partner, using AI to accelerate development and design. Focused on the small business owner as the primary user — someone who knows their business deeply but shouldn't need to know anything about websites.",
-    built: ["In progress."],
-    outcome: "In progress.",
-    links: [],
-  },
-  {
     slug: "next-size",
     title: "Next Size",
     company: undefined,
