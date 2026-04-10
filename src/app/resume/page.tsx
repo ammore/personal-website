@@ -26,7 +26,7 @@ export default function ResumePage() {
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
         <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
           <a
-            href="/api/resume-pdf"
+            href="/amanda-moreland-resume.pdf"
             download="amanda-moreland-resume.pdf"
             style={{
               display: "inline-flex",
