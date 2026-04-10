@@ -5,8 +5,7 @@ export const resumeBodyHtml = `
 <h1>Amanda Moreland</h1>
 <div class="subtitle">Product Leader</div>
 <div class="contact">
-  585-797-7879 &middot; <a href="mailto:amanda.m.moreland@gmail.com">amanda.m.moreland@gmail.com</a><br>
-  <a href="https://linkedin.com/in/amoreland">linkedin.com/in/amoreland</a> &middot; <a href="https://amandamore.land">amandamore.land</a> &middot; California
+  585-797-7879 &middot; <a href="mailto:amanda.m.moreland@gmail.com">amanda.m.moreland@gmail.com</a> &middot; <a href="https://linkedin.com/in/amoreland">linkedin.com/in/amoreland</a> &middot; <a href="https://amandamore.land">amandamore.land</a> &middot; California
 </div>
 
 <h2>Summary</h2>
@@ -78,7 +77,7 @@ export const resumeCss = `
   }
   h1 { font-size: 1.8rem; font-weight: 700; margin: 0 0 4px; }
   .subtitle { font-size: 1rem; color: #555; margin-bottom: 8px; }
-  .contact { font-size: 0.85rem; color: #555; margin-bottom: 24px; }
+  .contact { font-size: 0.78rem; color: #555; margin-bottom: 24px; white-space: nowrap; }
   .contact a { color: #555; text-decoration: underline; }
   h2 {
     font-size: 1.05rem; font-weight: 700;
