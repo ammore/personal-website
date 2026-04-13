@@ -19,8 +19,8 @@ export const resumeBodyHtml = `
 <ul>
   <li>Owned data integrations, APIs/SDKs, platform architecture, and monetization at a multi-channel engagement platform. Three teams, 16 engineers, one designer.</li>
   <li>Pushed AI-assisted development into the team's workflow (Claude Code, V0, LLMs for docs). Shipped Custom Events in roughly half the typical timeline; reached 100 customers across crypto, gaming, and consumer apps, ingesting 400M events weekly at time of launch (September 2025).</li>
-  <li>Rebuilt OneSignal's data model from device-centric to person-centric, migrating billions of devices over a year. The old model couldn't support enterprise customers; the new one could.</li>
-  <li>Built Event Streams from scratch, a platform delivering millions of events per second. Customers were paying CDPs just to access their own engagement data; we gave them a direct pipe. $1M revenue in year one, with deals ranging from low thousands to $250K.</li>
+  <li>Rebuilt OneSignal's data model from device-centric to person-centric, migrating billions of devices over a year. The old model couldn't support multi-channel customers; the new one could.</li>
+  <li>Built Event Streams (event webhook) from scratch, a platform delivering millions of events per second. Customers were paying CDPs just to access their own engagement data; we gave them a direct pipe. $1M revenue in year one, with deals ranging from low thousands to $250K.</li>
   <li>Identified an 11% revenue risk from a Google platform change, then designed a new pricing model with the CEO. Shipped in 10 weeks; 40% of enterprise customers migrated within a year.</li>
   <li>Built co-sell partnerships with Snowflake, Amplitude, HubSpot, Segment, and others. Shared pipeline, joint sales calls. 20% increase in ARR.</li>
   <li>Mentored six PMs, engineers, and tech leads. Multiple promotions, and several took on larger product areas as a result.</li>

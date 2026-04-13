@@ -34,6 +34,15 @@ export default function Contact() {
             <span>◷</span>
             <span>Schedule a call</span>
           </a>
+          <a
+            href="https://github.com/ammore"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 px-6 py-4 border border-[#262626] bg-[#111111] text-[#d4d4d4] rounded-2xl text-sm hover:border-[#ffffff] hover:text-white transition-colors"
+          >
+            <span>⌥</span>
+            <span>GitHub</span>
+          </a>
         </div>
       </div>
     </section>
