@@ -23,6 +23,8 @@ export const resumeBodyHtml = `
   <li>Built Event Streams (event webhook) from scratch, a platform delivering millions of events per second. Customers were paying CDPs just to access their own engagement data; we gave them a direct pipe. $1M revenue in year one, with deals ranging from low thousands to $250K.</li>
   <li>Identified an 11% revenue risk from a Google platform change, then designed a new pricing model with the CEO. Shipped in 10 weeks; 40% of enterprise customers migrated within a year.</li>
   <li>Built co-sell partnerships with Snowflake, Amplitude, HubSpot, Segment, and others. Shared pipeline, joint sales calls. 20% increase in ARR.</li>
+  <li>Built audit logs: immutable records of all user activity, exportable and API-accessible, supporting SOC 2 and HIPAA compliance.</li>
+  <li>Introduced more complex role-based access controls at app and org levels, adding Editor and Viewer roles with granular permissions.</li>
   <li>Mentored six PMs, engineers, and tech leads. Multiple promotions, and several took on larger product areas as a result.</li>
 </ul>
 
