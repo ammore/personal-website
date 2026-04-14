@@ -9,7 +9,7 @@ export const resumeBodyHtml = `
 </div>
 
 <h2>Summary</h2>
-<p>Ten years of product work at high-growth software companies. I've built new products, reworked pricing models, and shipped data platforms processing hundreds of millions of events. I gravitate toward hard technical problems with clear customer value.</p>
+<p>Ten years of product work at high-growth software companies. I've built new products, reworked pricing models, and shipped data platforms processing hundreds of millions of events.</p>
 
 <h2>Experience</h2>
 
