@@ -62,6 +62,12 @@ export const resumeBodyHtml = `
 <h3>St. Lawrence University</h3>
 <div class="edu-detail">B.S. Biology, Minors in Chemistry and Film Studies</div>
 
+<h2>Personal Projects</h2>
+<ul>
+  <li><strong>Next Size</strong> (nextsize.clothing): Kids' clothing inventory app with AI-powered voice logging (Claude) and photo matching (Claude Vision &rarr; Gemini). Expo + Supabase. Available on web and iOS TestFlight.</li>
+  <li><strong>Kitchen Land</strong> (kitchen.land): AI meal planning and kitchen inventory app. Claude for AI-powered voice logging for adding inventory, meal plan generation. Available on web.</li>
+</ul>
+
 <h2>Skills</h2>
 <p class="skills">Product strategy, 0-to-1 development, pricing and monetization, platform architecture, API and SDK design, data integrations, AI-driven development, competitive analysis, co-sell partnerships, go-to-market strategy, enterprise sales, stakeholder management, cross-functional collaboration, user research, data analysis, agile development, OKRs</p>
 `;
