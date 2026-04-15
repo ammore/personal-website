@@ -13,8 +13,16 @@ export const resumeBodyHtml = `
 
 <h2>Experience</h2>
 
+<h3>Coast App</h3>
+<div class="dates">November 2025 &ndash; April 2026</div>
+<div class="company">Product Manager (First Product Hire)</div>
+<ul>
+  <li>Hired to build the product function from scratch at a maintenance management platform with no prior product management, roadmapping, or structured customer communication.</li>
+  <li>Launched the Public API to beta and a Zapier integration. Established roadmapping and feedback processes at an organization in early stages of adopting formal product discipline.</li>
+</ul>
+
 <h3>OneSignal</h3>
-<div class="dates">2022 &ndash; 2025</div>
+<div class="dates">May 2022 &ndash; November 2025</div>
 <div class="company">Principal Product Manager (Product Lead, Data &amp; Integrations)</div>
 <ul>
   <li>Owned data integrations, APIs/SDKs, platform architecture, and monetization at a multi-channel engagement platform. Three teams, 16 engineers, one designer.</li>
@@ -29,7 +37,7 @@ export const resumeBodyHtml = `
 </ul>
 
 <h3>LaunchDarkly</h3>
-<div class="dates">2021 &ndash; 2022</div>
+<div class="dates">April 2021 &ndash; April 2022</div>
 <div class="company">Senior Product Manager</div>
 <ul>
   <li>Replaced LaunchDarkly's individual-user model with a flexible "Contexts" system that could target servers, devices, households, automated systems, and more. The old model only understood people; the new one worked for anything.</li>
@@ -37,7 +45,7 @@ export const resumeBodyHtml = `
 </ul>
 
 <h3>Hearsay Systems</h3>
-<div class="dates">2019 &ndash; 2021</div>
+<div class="dates">April 2019 &ndash; April 2021</div>
 <div class="company">Senior Product Manager</div>
 <ul>
   <li>Led Hearsay's fastest-growing product, a compliant communications platform for financial services, shipping messaging, voice, social, and CRM features under strict regulatory requirements.</li>
@@ -45,14 +53,14 @@ export const resumeBodyHtml = `
 </ul>
 
 <h3>Evidation Health</h3>
-<div class="dates">2018 &ndash; 2019</div>
+<div class="dates">June 2018 &ndash; April 2019</div>
 <div class="company">Associate Product Manager</div>
 <ul>
   <li>Led a brand pivot for a consumer health app with ~500K users, then implemented a targeting system that increased clinical study participation by 30% in three months.</li>
 </ul>
 
 <h3>Twilio</h3>
-<div class="dates">2016 &ndash; 2018</div>
+<div class="dates">February 2016 &ndash; May 2018</div>
 <div class="company">Technical Program Manager</div>
 <ul>
   <li>Joined to build financial data pipelines processing 100M+ transactions/day, partnering across Finance, Engineering, BI, and Data Platform.</li>
