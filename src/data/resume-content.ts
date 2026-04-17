@@ -94,7 +94,7 @@ export const resumeBodyHtml = `
 </div>
 
 <h2>Skills</h2>
-<p class="skills-text">Product strategy, 0-to-1 development, pricing and monetization, platform architecture, API and SDK design, data integrations, AI-driven development, competitive analysis, co-sell partnerships, go-to-market strategy, enterprise sales, stakeholder management, cross-functional collaboration, user research, data analysis, agile development, OKRs</p>
+<p class="skills-text">Product strategy, 0-to-1 development, pricing and monetization, platform architecture, API and SDK design, data integrations, AI-driven development, competitive analysis, co-sell partnerships, go-to-market strategy, enterprise sales, stakeholder management, cross-functional collaboration, user research, data analysis, agile development, SQL, OKRs</p>
 `;
 
 export const resumeCss = `
