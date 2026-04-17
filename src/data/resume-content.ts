@@ -101,33 +101,33 @@ export const resumeCss = `
   body, .resume-body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     color: #1a1a1a;
-    line-height: 1.65;
+    line-height: 1.5;
     max-width: 800px;
     margin: 0 auto;
-    padding: 48px 40px;
-    font-size: 15px;
+    padding: 36px 36px;
+    font-size: 14px;
     background: #fff;
   }
-  h1 { font-size: 32px; font-weight: 700; margin-bottom: 2px; letter-spacing: -0.5px; }
-  .subtitle { font-size: 16px; color: #555; margin-bottom: 4px; }
-  .contact { font-size: 14px; color: #555; margin-bottom: 32px; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 2px; letter-spacing: -0.5px; }
+  .subtitle { font-size: 15px; color: #555; margin-bottom: 3px; }
+  .contact { font-size: 13px; color: #555; margin-bottom: 24px; }
   .contact a { color: #555; text-decoration: underline; }
   h2 {
-    font-size: 18px; font-weight: 700;
-    margin-top: 28px; margin-bottom: 4px;
-    padding-bottom: 6px; border-bottom: 1px solid #ddd;
+    font-size: 16px; font-weight: 700;
+    margin-top: 20px; margin-bottom: 3px;
+    padding-bottom: 4px; border-bottom: 1px solid #ddd;
   }
-  .job { margin-top: 20px; }
-  .company { font-size: 16px; font-weight: 700; }
-  .dates { font-size: 14px; color: #555; margin-top: 2px; }
-  .role-title { font-size: 15px; color: #333; margin-top: 2px; margin-bottom: 8px; }
-  ul { padding-left: 20px; margin-top: 8px; list-style-type: disc; }
-  li { margin-bottom: 10px; padding-left: 4px; }
-  .summary-text { margin-top: 12px; margin-bottom: 8px; }
-  .education-entry { margin-top: 16px; }
-  .school { font-size: 16px; font-weight: 700; }
-  .degree { font-size: 15px; color: #333; margin-top: 2px; }
-  .skills-text { margin-top: 12px; }
-  .projects-text { margin-top: 12px; }
-  .projects-text p { margin-bottom: 8px; }
+  .job { margin-top: 14px; }
+  .company { font-size: 15px; font-weight: 700; }
+  .dates { font-size: 13px; color: #555; margin-top: 1px; }
+  .role-title { font-size: 14px; color: #333; margin-top: 1px; margin-bottom: 5px; }
+  ul { padding-left: 18px; margin-top: 5px; list-style-type: disc; }
+  li { margin-bottom: 5px; padding-left: 2px; }
+  .summary-text { margin-top: 8px; margin-bottom: 6px; }
+  .education-entry { margin-top: 12px; }
+  .school { font-size: 15px; font-weight: 700; }
+  .degree { font-size: 14px; color: #333; margin-top: 2px; }
+  .skills-text { margin-top: 8px; }
+  .projects-text { margin-top: 8px; }
+  .projects-text p { margin-bottom: 5px; }
 `;
