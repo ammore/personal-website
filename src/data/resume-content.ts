@@ -80,6 +80,7 @@ export const resumeBodyHtml = `
   </ul>
 </div>
 
+<div class="page-break-before"></div>
 <h2>Education</h2>
 <div class="education-entry">
   <div class="school">St. Lawrence University</div>
@@ -130,4 +131,5 @@ export const resumeCss = `
   .skills-text { margin-top: 8px; }
   .projects-text { margin-top: 8px; }
   .projects-text p { margin-bottom: 5px; }
+  .page-break-before { break-before: page; }
 `;
