@@ -65,7 +65,7 @@ describe("Resume PDF stays in sync with resume-content.ts", () => {
 
     const contentSnippets = [
       "maintenance management platform",
-      "multi-channel engagement platform",
+      "marketing engagement platform",
       "Event Streams",
       "audit logs",
       "role-based access controls",
@@ -73,6 +73,7 @@ describe("Resume PDF stays in sync with resume-content.ts", () => {
       "compliant communications platform",
       "clinical study participation",
       "financial data pipelines",
+      "cost reconciliation",
     ];
 
     for (const snippet of contentSnippets) {
