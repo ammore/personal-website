@@ -4,16 +4,16 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="min-h-screen flex items-center px-6 pt-20"
+      className="px-6 pt-24 pb-10 md:pt-28 md:pb-14"
     >
-      <div className="max-w-5xl mx-auto w-full py-24 grid md:grid-cols-2 gap-16 items-center">
+      <div className="max-w-5xl mx-auto w-full grid md:grid-cols-2 gap-10 md:gap-14 items-center">
         <div>
-          <h1 className="font-serif text-6xl md:text-7xl font-semibold text-white leading-tight mb-8">
+          <h1 className="font-serif text-6xl md:text-7xl font-semibold text-white leading-tight mb-6">
             Hi, I&apos;m
             <br />
             Amanda.
           </h1>
-          <div className="flex items-center gap-3 text-[#a3a3a3] text-sm mb-12">
+          <div className="flex items-center gap-3 text-[#a3a3a3] text-sm mb-8">
             <span>📍</span>
             <span>South Lake Tahoe, CA</span>
           </div>

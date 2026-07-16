@@ -1,14 +1,14 @@
 export default function Contact() {
   return (
-    <section id="contact" className="py-24 px-6">
+    <section id="contact" className="py-12 md:py-16 px-6">
       <div className="max-w-5xl mx-auto">
-        <p className="text-[#ffffff] text-sm font-medium tracking-widest uppercase mb-4">
+        <p className="text-[#ffffff] text-sm font-medium tracking-widest uppercase mb-3">
           Contact
         </p>
-        <h2 className="font-serif text-4xl md:text-5xl font-semibold text-white mb-6">
+        <h2 className="font-serif text-4xl md:text-5xl font-semibold text-white mb-5">
           Let&apos;s talk.
         </h2>
-        <div className="flex flex-wrap gap-4 mt-6">
+        <div className="flex flex-wrap gap-4">
           <a
             href="mailto:amanda.m.moreland@gmail.com"
             className="flex items-center gap-3 px-6 py-4 bg-white text-black rounded-2xl text-sm hover:bg-[#e5e5e5] transition-colors"
