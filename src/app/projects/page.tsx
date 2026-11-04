@@ -29,16 +29,6 @@ export default function ProjectsPage() {
               <p className="text-sm text-[#a3a3a3] leading-relaxed mb-6 flex-1">
                 {project.tagline}
               </p>
-              <div className="flex flex-wrap gap-2 mb-6">
-                {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-xs text-[#a3a3a3] border border-[#262626] px-2 py-0.5 rounded-full"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
               {project.url && (
                 <a
                   href={project.url}
