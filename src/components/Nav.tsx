@@ -25,9 +25,6 @@ export default function Nav() {
           Amanda Moreland
         </a>
         <div className="flex items-center gap-8">
-          <a href="/#about" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
-            About
-          </a>
           <a href="/resume" className="text-sm text-[#a3a3a3] hover:text-white transition-colors">
             Resume
           </a>
