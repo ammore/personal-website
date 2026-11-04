@@ -1,3 +1,5 @@
+import { contact, mailtoHref } from "@/data/contact";
+
 export default function Contact() {
   return (
     <section id="contact" className="py-12 md:py-16 px-6">
@@ -10,14 +12,14 @@ export default function Contact() {
         </h2>
         <div className="flex flex-wrap gap-4">
           <a
-            href="mailto:amanda.m.moreland@gmail.com"
+            href={mailtoHref}
             className="flex items-center gap-3 px-6 py-4 bg-white text-black rounded-2xl text-sm hover:bg-[#e5e5e5] transition-colors"
           >
             <span>✉</span>
-            <span>amanda.m.moreland@gmail.com</span>
+            <span>{contact.email}</span>
           </a>
           <a
-            href="https://www.linkedin.com/in/ammoreland/"
+            href={contact.linkedin.url}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 border border-[#262626] bg-[#111111] text-[#d4d4d4] rounded-2xl text-sm hover:border-[#ffffff] hover:text-white transition-colors"
@@ -26,16 +28,7 @@ export default function Contact() {
             <span>LinkedIn</span>
           </a>
           <a
-            href="https://calendly.com/amanda-m-moreland/30min"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-3 px-6 py-4 border border-[#262626] bg-[#111111] text-[#d4d4d4] rounded-2xl text-sm hover:border-[#ffffff] hover:text-white transition-colors"
-          >
-            <span>◷</span>
-            <span>Schedule a call</span>
-          </a>
-          <a
-            href="https://github.com/ammore"
+            href={contact.github.url}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-4 border border-[#262626] bg-[#111111] text-[#d4d4d4] rounded-2xl text-sm hover:border-[#ffffff] hover:text-white transition-colors"

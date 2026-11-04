@@ -1,11 +1,14 @@
 // Single source of truth for resume content.
 // Edit here — both the /resume page and the PDF download will update automatically.
+// Contact info and profile links come from ./contact.ts — edit them there.
+
+import { contact, mailtoHref } from "./contact";
 
 export const resumeBodyHtml = `
 <h1>Amanda Moreland</h1>
 <div class="subtitle">Product Leader</div>
 <div class="contact">
-  585-797-7879 &middot; <a href="mailto:amanda.m.moreland@gmail.com">amanda.m.moreland@gmail.com</a> &middot; <a href="https://linkedin.com/in/amoreland">linkedin.com/in/amoreland</a> &middot; <a href="https://amandamore.land">amandamore.land</a> &middot; California
+  ${contact.phone} &middot; <a href="${mailtoHref}">${contact.email}</a> &middot; <a href="${contact.linkedin.url}">${contact.linkedin.display}</a> &middot; <a href="${contact.website.url}">${contact.website.display}</a> &middot; ${contact.location}
 </div>
 
 <h2>Summary</h2>
