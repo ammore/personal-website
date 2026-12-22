@@ -1,11 +1,25 @@
 // Run with: npm run generate-pdf
 // Requires Google Chrome installed at the default macOS path.
 // Re-run whenever you update src/data/resume-content.ts
+//
+// For a tailored variant (src/data/resume-content-<variant>.ts), pass its name:
+//   npm run generate-pdf -- ffeib3rg
+// which writes public/amanda-moreland-resume-<variant>.pdf
 
 import puppeteer from "puppeteer-core";
 import fs from "fs";
 import path from "path";
-import { resumeBodyHtml, resumeCss } from "../src/data/resume-content";
+
+const variant = process.argv[2];
+if (variant && !/^[a-z0-9-]+$/.test(variant)) {
+  throw new Error(`Invalid variant name: ${variant}`);
+}
+const suffix = variant ? `-${variant}` : "";
+
+(async () => {
+  const { resumeBodyHtml, resumeCss } = await import(
+    `../src/data/resume-content${suffix}`
+  );
 
 const html = `<!DOCTYPE html>
 <html lang="en">
@@ -29,7 +43,6 @@ const html = `<!DOCTYPE html>
 <body>${resumeBodyHtml}</body>
 </html>`;
 
-(async () => {
   const browser = await puppeteer.launch({
     executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
     headless: true,
@@ -38,7 +51,7 @@ const html = `<!DOCTYPE html>
   const page = await browser.newPage();
   await page.setContent(html, { waitUntil: "networkidle0" });
 
-  const outputPath = path.resolve(process.cwd(), "public/amanda-moreland-resume.pdf");
+  const outputPath = path.resolve(process.cwd(), `public/amanda-moreland-resume${suffix}.pdf`);
   await page.pdf({
     path: outputPath,
     format: "Letter",
