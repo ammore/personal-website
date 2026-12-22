@@ -30,7 +30,7 @@ export const resumeBodyHtml = `
 <div class="job">
   <div class="company">OneSignal</div>
   <div class="dates">May 2022 &ndash; November 2025</div>
-  <div class="role-title">Principal Product Manager (Data Platform &amp; Integrations)</div>
+  <div class="role-title">Principal Product Manager (User Data Platform &amp; Integrations)</div>
   <ul>
     <li>Designed and shipped Custom Events (100 customers and 400M events/week at launch) across APIs, mobile and web SDKs, CDPs, and data warehouses. Built a customer-facing events index and observability layer so developers could monitor ingested events, check data volume, validate payloads, and troubleshoot on their own, increasing data trust and cutting support tickets.</li>
     <li>Turned internal infrastructure into Event Streams, a self-serve event webhook product delivering millions of events/sec, generating $1M in year-one revenue (deals from low thousands to $250K). Customers no longer needed a CDP to access their own data, and built-in delivery logs let them monitor stream health and debug webhook failures themselves.</li>
