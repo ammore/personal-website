@@ -33,7 +33,6 @@ export const resumeBodyHtml = `
   <div class="role-title">Principal Product Manager (Data Platform &amp; Integrations)</div>
   <ul>
     <li>Designed and shipped Custom Events (100 customers and 400M events/week at launch) across APIs, mobile and web SDKs, CDPs, and data warehouses. Built a customer-facing events index and observability layer so developers could monitor ingested events, check data volume, validate payloads, and troubleshoot on their own, increasing data trust and cutting support tickets.</li>
-    <li>Used Honeycomb, Grafana, and Google Cloud logs alongside engineers to trace Sidekiq enqueue delays and API usage patterns, which shaped what we built into the customer-facing observability tools.</li>
     <li>Turned internal infrastructure into Event Streams, a self-serve event webhook product delivering millions of events/sec, generating $1M in year-one revenue (deals from low thousands to $250K). Customers no longer needed a CDP to access their own data, and built-in delivery logs let them monitor stream health and debug webhook failures themselves.</li>
     <li>Identified an 11% revenue risk from a Google platform change and partnered with the CEO to design and ship a new pricing model in 10 weeks; 40% of enterprise customers migrated within a year.</li>
     <li>Rebuilt OneSignal's core data model from device-centric to person-centric, defining how customer data was structured, validated, and trusted across billions of migrated records.</li>
