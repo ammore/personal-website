@@ -88,7 +88,7 @@ export const resumeBodyHtml = `
 </ul>
 
 <h2>Skills</h2>
-<p class="skills-text">Product strategy, 0-to-1 development, platform architecture, API and SDK design, data integrations, event instrumentation, webhooks and streaming, pricing and monetization, co-sell partnerships, go-to-market strategy, user research, data analysis, SQL, AI-assisted development</p>
+<p class="skills-text">Product strategy, 0-to-1 development, platform architecture, API and SDK design, data integrations, event instrumentation, webhooks and streaming, pricing and monetization, co-sell partnerships, go-to-market strategy, user research, data analysis, SQL, data observability, AI-assisted development</p>
 
 <h2>Education</h2>
 <div class="education-entry">
