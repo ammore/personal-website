@@ -38,7 +38,7 @@ export const resumeBodyHtml = `
     <li>Rebuilt OneSignal's core data model from device-centric to person-centric, defining how customer data was structured, validated, and trusted across billions of migrated records.</li>
     <li>Drove a 20% increase in ARR by growing first-party integrations from 3 to 26+ (including Snowflake, Amplitude, Mixpanel, HubSpot, and Segment) and running joint GTM.</li>
     <li>Mentored six PMs, engineers, and tech leads on product thinking and customer discovery, leading to multiple promotions and expanded ownership.</li>
-    <li>Introduced AI-assisted development workflows to the team (Claude Code, v0, LLM-assisted docs).</li>
+    <li>Brought AI-assisted development into the team's workflow (Claude Code, v0, LLMs for docs).</li>
   </ul>
 </div>
 
