@@ -81,7 +81,7 @@ export const resumeBodyHtml = `
 </div>
 
 <div class="page-break-before"></div>
-<h2>Hands-On Building &amp; Personal Projects</h2>
+<h2>Side Projects</h2>
 <ul>
   <li><strong>Next Size (nextsize.clothing):</strong> Built and shipped a kids' clothing inventory app on web and iOS TestFlight using Expo, Supabase, and Claude Code, featuring AI voice logging (Claude) and photo matching (Gemini).</li>
   <li><strong>Kitchen Land (kitchen.land):</strong> Launched an AI meal planning and kitchen inventory web app using Supabase and Claude for voice-based inventory ingestion and automated meal plan generation.</li>
