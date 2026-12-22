@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
-import { resumeBodyHtml, resumeCss } from "@/data/resume-content-ffeib3rg";
+import { resumeBodyHtml, resumeCss } from "@/data/resume-content-posthog";
 
 // Unlisted page: not linked anywhere, noindex, and disallowed in robots.txt.
 export const metadata: Metadata = {
@@ -37,7 +37,7 @@ export default function TailoredResumePage() {
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
         <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
           <a
-            href="/amanda-moreland-resume-ffeib3rg.pdf"
+            href="/amanda-moreland-resume-posthog.pdf"
             download="amanda-moreland-resume.pdf"
             style={{
               display: "inline-flex",

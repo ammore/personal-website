@@ -1,11 +1,11 @@
 import { describe, it } from "vitest";
 import { readFileSync } from "fs";
 import { resolve } from "path";
-import { resumeBodyHtml } from "../data/resume-content-ffeib3rg";
+import { resumeBodyHtml } from "../data/resume-content-posthog";
 
-// Unlisted tailored resume (/resume-ffeib3rg). Regenerate with:
-//   npm run generate-pdf -- ffeib3rg
-const PDF_PATH = resolve(__dirname, "../../public/amanda-moreland-resume-ffeib3rg.pdf");
+// Unlisted tailored resume (/resume-posthog). Regenerate with:
+//   npm run generate-pdf -- posthog
+const PDF_PATH = resolve(__dirname, "../../public/amanda-moreland-resume-posthog.pdf");
 
 async function extractPdfText(path: string): Promise<string> {
   const pdfjsLib = await import("pdfjs-dist/legacy/build/pdf.mjs");
@@ -32,7 +32,7 @@ const plainText = (html: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-describe("Tailored resume PDF (ffeib3rg) stays in sync with its content file", () => {
+describe("Tailored resume PDF (posthog) stays in sync with its content file", () => {
   it("every sentence in the HTML appears in the PDF", async () => {
     const pdfText = stripAll(await extractPdfText(PDF_PATH));
     const missing = plainText(resumeBodyHtml)
@@ -42,7 +42,7 @@ describe("Tailored resume PDF (ffeib3rg) stays in sync with its content file", (
     if (missing.length > 0) {
       throw new Error(
         `${missing.length} sentence(s) missing in PDF. First: "${missing[0].slice(0, 80)}..."` +
-          `\n\nRun "npm run generate-pdf -- ffeib3rg" to regenerate.`
+          `\n\nRun "npm run generate-pdf -- posthog" to regenerate.`
       );
     }
   });

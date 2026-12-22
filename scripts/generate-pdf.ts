@@ -3,7 +3,7 @@
 // Re-run whenever you update src/data/resume-content.ts
 //
 // For a tailored variant (src/data/resume-content-<variant>.ts), pass its name:
-//   npm run generate-pdf -- ffeib3rg
+//   npm run generate-pdf -- posthog
 // which writes public/amanda-moreland-resume-<variant>.pdf
 
 import puppeteer from "puppeteer-core";

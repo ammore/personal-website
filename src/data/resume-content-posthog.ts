@@ -1,4 +1,4 @@
-// Tailored resume variant for an unlisted page (/resume-ffeib3rg).
+// Tailored resume variant for an unlisted page (/resume-posthog).
 // The main resume lives in ./resume-content.ts. This file is independent of it.
 // Contact info comes from ./contact.ts.
 
