@@ -89,7 +89,7 @@ export const resumeBodyHtml = `
 </ul>
 
 <h2>Skills</h2>
-<p class="skills-text">Honeycomb, Grafana, SQL, data modeling, event instrumentation, product analytics (activation, retention, churn), customer discovery, pricing and packaging, competitive analysis, 0-to-1 development, platform architecture, API and SDK design, data integrations, webhooks and streaming infrastructure, Claude Code, Expo, Supabase, AI-assisted workflows</p>
+<p class="skills-text">Product strategy, 0-to-1 development, pricing and monetization, platform architecture, API and SDK design, data integrations, AI-driven development, competitive analysis, co-sell partnerships, go-to-market strategy, enterprise sales, stakeholder management, cross-functional collaboration, user research, data analysis, agile development, SQL, OKRs</p>
 
 <h2>Education</h2>
 <div class="education-entry">
