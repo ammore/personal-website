@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "generate-pdf": "npx tsx scripts/generate-pdf.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "deploy": "npm run build && aws s3 sync out s3://ammore-site-amandamore-land-473320741315 --delete --profile personal && aws cloudfront create-invalidation --distribution-id E2UIVGA5U6B7T --paths '/*' --profile personal"
   },
   "dependencies": {
     "next": "16.1.6",

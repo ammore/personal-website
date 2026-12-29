@@ -1,14 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Keep unlisted resume PDFs out of search results.
-  async headers() {
-    return [
-      {
-        source: "/amanda-moreland-resume-:variant.pdf",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-    ];
+  // Static export for AWS S3 + CloudFront hosting.
+  // X-Robots-Tag: noindex, nofollow on /amanda-moreland-resume-*.pdf
+  // is enforced by CloudFront's response headers policy (see code/infra).
+  output: "export",
+  trailingSlash: true,
+  images: {
+    unoptimized: true,
   },
 };
 
