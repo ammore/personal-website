@@ -1,11 +1,23 @@
 import { describe, it } from "vitest";
 import { readFileSync } from "fs";
 import { resolve } from "path";
-import { resumeBodyHtml } from "../data/resume-content-posthog";
+import { resumeBodyHtml as posthogHtml } from "../data/resume-content-posthog";
+import { resumeBodyHtml as quoHtml } from "../data/resume-content-quo";
 
-// Unlisted tailored resume (/resume-posthog). Regenerate with:
-//   npm run generate-pdf -- posthog
-const PDF_PATH = resolve(__dirname, "../../public/amanda-moreland-resume-posthog.pdf");
+// Unlisted tailored resumes (/resume-<variant>). Regenerate with:
+//   npm run generate-pdf -- <variant>
+const VARIANTS = [
+  {
+    name: "posthog",
+    html: posthogHtml,
+    pdfPath: resolve(__dirname, "../../public/amanda-moreland-resume-posthog.pdf"),
+  },
+  {
+    name: "quo",
+    html: quoHtml,
+    pdfPath: resolve(__dirname, "../../public/amanda-moreland-resume-quo.pdf"),
+  },
+];
 
 async function extractPdfText(path: string): Promise<string> {
   const pdfjsLib = await import("pdfjs-dist/legacy/build/pdf.mjs");
@@ -19,7 +31,7 @@ async function extractPdfText(path: string): Promise<string> {
   return pages.join(" ");
 }
 
-const stripAll = (s: string) => s.replace(/[\s ]+/g, "").toLowerCase();
+const stripAll = (s: string) => s.replace(/[\s\u00A0]+/g, "").toLowerCase();
 
 const plainText = (html: string) =>
   html
@@ -32,18 +44,21 @@ const plainText = (html: string) =>
     .replace(/\s+/g, " ")
     .trim();
 
-describe("Tailored resume PDF (posthog) stays in sync with its content file", () => {
-  it("every sentence in the HTML appears in the PDF", async () => {
-    const pdfText = stripAll(await extractPdfText(PDF_PATH));
-    const missing = plainText(resumeBodyHtml)
-      .split(/(?<=[.!?])\s+/)
-      .filter((s) => s.length > 20)
-      .filter((s) => !pdfText.includes(stripAll(s.slice(0, 50))));
-    if (missing.length > 0) {
-      throw new Error(
-        `${missing.length} sentence(s) missing in PDF. First: "${missing[0].slice(0, 80)}..."` +
-          `\n\nRun "npm run generate-pdf -- posthog" to regenerate.`
-      );
-    }
-  });
-});
+describe.each(VARIANTS)(
+  "Tailored resume PDF ($name) stays in sync with its content file",
+  ({ name, html, pdfPath }) => {
+    it("every sentence in the HTML appears in the PDF", async () => {
+      const pdfText = stripAll(await extractPdfText(pdfPath));
+      const missing = plainText(html)
+        .split(/(?<=[.!?])\s+/)
+        .filter((s) => s.length > 20)
+        .filter((s) => !pdfText.includes(stripAll(s.slice(0, 50))));
+      if (missing.length > 0) {
+        throw new Error(
+          `${missing.length} sentence(s) missing in PDF. First: "${missing[0].slice(0, 80)}..."` +
+            `\n\nRun "npm run generate-pdf -- ${name}" to regenerate.`
+        );
+      }
+    });
+  }
+);
