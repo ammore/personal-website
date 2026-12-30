@@ -18,37 +18,37 @@ export default async function ProjectPage({
 
   if (!project) notFound();
 
+  const backHref = project.type === "personal" ? "/projects" : "/#work";
+  const backLabel =
+    project.type === "personal" ? "← All side projects" : "← Back to work";
+
   return (
     <>
       <Nav />
       <main className="max-w-3xl mx-auto px-6 pt-32 pb-24">
         <Link
-          href="/work"
-          className="text-sm text-[#a3a3a3] hover:text-[#ffffff] transition-colors mb-10 inline-flex items-center gap-2"
+          href={backHref}
+          className="text-sm font-medium text-[#6E736B] hover:text-[#1F4332] transition-colors mb-8 inline-flex items-center gap-2"
         >
-          ← All work
+          {backLabel}
         </Link>
 
-        <div className="mt-8 mb-4 flex flex-wrap gap-2 items-center">
-          {project.company && (
-            <span className="text-xs text-[#ffffff] font-medium bg-[#111111] px-3 py-1 rounded-full">
-              {project.company}
-            </span>
-          )}
-          {!project.company && (
-            <span className="text-xs text-[#a3a3a3] font-medium bg-[#111111] px-3 py-1 rounded-full">
-              Personal Project
-            </span>
-          )}
+        <div className="mt-6 mb-4 flex flex-wrap gap-2.5 items-center">
+          <span className="text-xs font-medium text-[#1F4332] bg-[#E6EFEA] px-3 py-1 rounded-full">
+            {project.company ?? project.status ?? "Side Project"}
+          </span>
           {project.timeline && (
-            <span className="text-xs text-[#a3a3a3]">{project.timeline}</span>
+            <span className="text-xs text-[#6E736B]">{project.timeline}</span>
+          )}
+          {project.role && (
+            <span className="text-xs text-[#6E736B]">· {project.role}</span>
           )}
         </div>
 
-        <h1 className="font-serif text-4xl md:text-5xl font-semibold text-white mb-4">
+        <h1 className="font-serif text-4xl md:text-5xl font-semibold text-[#1A1D1A] tracking-[-0.02em] mb-4">
           {project.title}
         </h1>
-        <p className="text-lg text-[#a3a3a3] leading-relaxed mb-10">
+        <p className="text-lg sm:text-xl text-[#4A4F49] leading-relaxed mb-8">
           {project.tagline}
         </p>
 
@@ -56,69 +56,80 @@ export default async function ProjectPage({
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="text-xs text-[#a3a3a3] border border-[#262626] px-3 py-1 rounded-full"
+              className="text-xs text-[#6E736B] bg-white border border-[#E2DCD0] px-3 py-1 rounded-full"
             >
               {tag}
             </span>
           ))}
         </div>
 
-        <div className="space-y-12">
+        <div className="space-y-10">
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+            <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-3">
               Overview
             </h2>
-            <p className="text-[#d4d4d4] leading-relaxed">{project.summary}</p>
+            <p className="text-[#4A4F49] leading-relaxed text-base sm:text-lg">
+              {project.summary}
+            </p>
           </section>
 
-          <div className="border-t border-[#111111]" />
+          <div className="border-t border-[#E2DCD0]" />
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+            <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-3">
               The Problem
             </h2>
-            <p className="text-[#d4d4d4] leading-relaxed">{project.problem}</p>
+            <p className="text-[#4A4F49] leading-relaxed text-base sm:text-lg">
+              {project.problem}
+            </p>
           </section>
 
-          <div className="border-t border-[#111111]" />
+          <div className="border-t border-[#E2DCD0]" />
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+            <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-3">
               My Approach
             </h2>
-            <p className="text-[#d4d4d4] leading-relaxed">{project.approach}</p>
+            <p className="text-[#4A4F49] leading-relaxed text-base sm:text-lg">
+              {project.approach}
+            </p>
           </section>
 
-          <div className="border-t border-[#111111]" />
+          <div className="border-t border-[#E2DCD0]" />
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+            <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-4">
               What We Built
             </h2>
             <ul className="space-y-3">
               {project.built.map((item, i) => (
-                <li key={i} className="flex gap-3 text-[#d4d4d4] leading-relaxed">
-                  <span className="text-[#ffffff] mt-0.5 shrink-0">→</span>
+                <li
+                  key={i}
+                  className="flex gap-3 text-[#4A4F49] leading-relaxed text-base sm:text-lg"
+                >
+                  <span className="text-[#1F4332] mt-0.5 shrink-0">→</span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </section>
 
-          <div className="border-t border-[#111111]" />
+          <div className="border-t border-[#E2DCD0]" />
 
           <section>
-            <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+            <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-3">
               Outcome
             </h2>
-            <p className="text-[#d4d4d4] leading-relaxed">{project.outcome}</p>
+            <p className="text-[#4A4F49] leading-relaxed text-base sm:text-lg">
+              {project.outcome}
+            </p>
           </section>
 
           {project.links && project.links.length > 0 && (
             <>
-              <div className="border-t border-[#111111]" />
+              <div className="border-t border-[#E2DCD0]" />
               <section>
-                <h2 className="font-serif text-2xl font-semibold text-white mb-4">
+                <h2 className="font-serif text-2xl font-semibold text-[#1A1D1A] mb-4">
                   Links
                 </h2>
                 <div className="flex flex-wrap gap-3">
@@ -128,7 +139,7 @@ export default async function ProjectPage({
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm px-4 py-2 border border-[#262626] rounded-full text-[#d4d4d4] hover:border-[#ffffff] hover:text-white transition-colors"
+                      className="text-sm font-medium px-5 py-2.5 bg-white border border-[#D8D0C0] rounded-full text-[#1A1D1A] hover:border-[#1F4332] hover:text-[#1F4332] transition-colors"
                     >
                       {link.label} ↗
                     </a>
