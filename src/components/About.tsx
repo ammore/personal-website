@@ -34,11 +34,11 @@ export default function About() {
               products that customers love.
             </p>
             <p>
-              At OneSignal I led three platform teams across 16 engineers,
-              shipping Custom Events, Event Streams, and a full redesign of the
-              core user model. Before that I worked on LaunchDarkly&apos;s
-              migration to Contexts, grew compliant communications software at
-              Hearsay Systems, and built financial data pipelines at Twilio.
+              At OneSignal I led 3 teams across 16 engineers, shipping Custom
+              Events, Event Streams, and a full redesign of the core user model.
+              Before that I worked on LaunchDarkly&apos;s migration to Contexts,
+              grew compliant communications software at Hearsay Systems, and
+              built financial data pipelines at Twilio.
             </p>
             <p>
               Outside of work, I spend a lot of time building side projects and
