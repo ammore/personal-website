@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
+import TrackedLink from "@/components/TrackedLink";
 import { resumeBodyHtml, resumeCss } from "@/data/resume-content-quo";
 
 // Unlisted page: not linked anywhere, noindex, and disallowed in robots.txt.
@@ -36,7 +37,9 @@ export default function QuoResumePage() {
       <Nav />
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
         <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
-          <a
+          <TrackedLink
+            event="resume_downloaded"
+            properties={{ resume_variant: "quo" }}
             href="/amanda-moreland-resume-quo.pdf"
             download="amanda-moreland-resume.pdf"
             style={{
@@ -52,7 +55,7 @@ export default function QuoResumePage() {
             }}
           >
             ↓ Download PDF
-          </a>
+          </TrackedLink>
         </div>
         <div
           className="resume-body"

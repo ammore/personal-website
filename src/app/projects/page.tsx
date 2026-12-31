@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import TrackedLink from "@/components/TrackedLink";
 import { projects } from "@/data/projects";
 
 const personalProjects = projects.filter((p) => p.type === "personal");
@@ -62,14 +63,16 @@ export default function ProjectsPage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-[#E2DCD0]/80">
                 {project.url && (
-                  <a
+                  <TrackedLink
+                    event="project_site_visited"
+                    properties={{ project_slug: project.slug, link_location: "projects" }}
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-5 py-2.5 bg-[#1F4332] text-[#F7F4EE] rounded-full text-sm font-medium hover:bg-[#163225] transition-colors"
                   >
                     Visit {project.url.replace("https://", "")} ↗
-                  </a>
+                  </TrackedLink>
                 )}
                 <Link
                   href={`/work/${project.slug}`}

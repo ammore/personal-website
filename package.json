@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "next": "16.1.6",
+    "posthog-js": "^1.468.0",
     "puppeteer-core": "^24.40.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"

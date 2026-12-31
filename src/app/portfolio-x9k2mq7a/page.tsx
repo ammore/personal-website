@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import TrackedLink from "@/components/TrackedLink";
 import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
@@ -127,15 +128,21 @@ export default function PortfolioPage() {
                     </h3>
                     <div className="flex flex-wrap gap-3">
                       {project.links.map((link) => (
-                        <a
+                        <TrackedLink
                           key={link.url}
+                          event="project_reference_link_clicked"
+                          properties={{
+                            project_slug: project.slug,
+                            link_label: link.label,
+                            link_location: "portfolio",
+                          }}
                           href={link.url}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-sm font-medium px-4 py-2 bg-white border border-[#D8D0C0] rounded-full text-[#1A1D1A] hover:border-[#1F4332] hover:text-[#1F4332] transition-colors"
                         >
                           {link.label} ↗
-                        </a>
+                        </TrackedLink>
                       ))}
                     </div>
                   </section>
