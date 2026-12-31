@@ -1,4 +1,5 @@
 import Nav from "@/components/Nav";
+import TrackedLink from "@/components/TrackedLink";
 import { resumeBodyHtml, resumeCss } from "@/data/resume-content";
 
 const pageCss = resumeCss + `
@@ -25,7 +26,9 @@ export default function ResumePage() {
       <Nav />
       <div style={{ background: "#fff", minHeight: "100vh", paddingTop: "80px" }}>
         <div className="no-print" style={{ maxWidth: "800px", margin: "0 auto", padding: "16px 24px 0", display: "flex", justifyContent: "flex-end" }}>
-          <a
+          <TrackedLink
+            event="resume_downloaded"
+            properties={{ resume_variant: "general" }}
             href="/amanda-moreland-resume.pdf"
             download="amanda-moreland-resume.pdf"
             style={{
@@ -41,7 +44,7 @@ export default function ResumePage() {
             }}
           >
             ↓ Download PDF
-          </a>
+          </TrackedLink>
         </div>
         <div
           className="resume-body"

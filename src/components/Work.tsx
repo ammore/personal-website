@@ -1,4 +1,5 @@
 import Link from "next/link";
+import TrackedLink from "@/components/TrackedLink";
 import { projects } from "@/data/projects";
 
 const caseStudies = projects.filter((p) => p.type === "case-study");
@@ -100,14 +101,16 @@ export default function Work() {
                 </div>
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   {project.url && (
-                    <a
+                    <TrackedLink
+                      event="project_site_visited"
+                      properties={{ project_slug: project.slug, link_location: "home" }}
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm font-medium text-[#1F4332] hover:underline underline-offset-4"
                     >
                       Visit {project.url.replace("https://", "")} ↗
-                    </a>
+                    </TrackedLink>
                   )}
                   <Link
                     href={`/work/${project.slug}`}
