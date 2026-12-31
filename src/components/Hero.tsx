@@ -14,10 +14,13 @@ export default function Hero() {
               Hi, I&apos;m Amanda.
             </h1>
             <p className="text-lg sm:text-xl text-[#4A4F49] leading-relaxed mb-8 max-w-xl">
-              I build data platforms, developer tools, and new products from
-              scratch. Over the last decade I&apos;ve led product at OneSignal,
-              LaunchDarkly, Hearsay Systems, and Twilio, and I build AI apps on
-              the side.
+              Welcome to my website. I&apos;m a product leader with 12 years in
+              tech across enterprise software, developer tools, and data
+              platforms. I started out my career in tech building financial data
+              pipelines, and since moving into product I&apos;ve launched 0→1
+              products, reworked pricing models, and built/scaled data
+              infrastructure processing hundreds of millions of events. Outside
+              of work, I design and build apps with AI.
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Link

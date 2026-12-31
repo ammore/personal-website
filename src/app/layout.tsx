@@ -15,7 +15,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: "Amanda Moreland | Product Leader",
   description:
-    "Product leader with 10 years building data platforms, developer tools, and new products at OneSignal, LaunchDarkly, Hearsay Systems, and Twilio.",
+    "Product leader with 12 years in tech across enterprise software, developer tools, and data platforms.",
 };
 
 export default function RootLayout({

@@ -17,7 +17,7 @@ export default function WorkPage() {
           Products &amp; platforms I&apos;ve led.
         </h1>
         <p className="text-[#4A4F49] text-lg max-w-2xl leading-relaxed mb-14">
-          Case studies from a decade leading data infrastructure, developer
+          Case studies from over a decade leading data infrastructure, developer
           tools, and enterprise software.
         </p>
 
